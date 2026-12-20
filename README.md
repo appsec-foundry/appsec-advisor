@@ -7,6 +7,8 @@
 [![SARIF](https://img.shields.io/badge/SARIF-v2.1.0-blue.svg)](https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html)
 [![codecov](https://codecov.io/gh/appsec-foundry/appsec-advisor/graph/badge.svg)](https://codecov.io/gh/appsec-foundry/appsec-advisor)
 
+> ⚠️ **Superseded: use [appsec-analyzer](https://github.com/appsec-foundry/appsec-analyzer) instead.** `appsec-advisor` is no longer the recommended tool for security assessments. New installations and new work should use `appsec-analyzer`.
+
 > ⚠️ **Beta: not production ready.** `appsec-advisor` is under active development. Interfaces, schemas, and output may change without notice.
 
 `appsec-advisor` is a Claude Code plugin for application security analysis and review. Its main command, `/appsec-advisor:appsec-analyzer`, performs **repository-based security analysis with a focus on architecture**. It examines code and configuration to assess security controls, implementation weaknesses, and design risks. The resulting Security Assessment ties findings to repository evidence and provides prioritized remediation guidance for developers, architects, and AppSec reviewers.
