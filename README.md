@@ -1,8 +1,8 @@
 # appsec-advisor
 
-> [!CAUTION]
-> ## `appsec-advisor` is superseded
-> **Use [appsec-analyzer](https://github.com/appsec-foundry/appsec-analyzer#quick-start) instead.** Do not start new installations or new work with `appsec-advisor`.
+> [!IMPORTANT]
+> **`appsec-advisor` is superseded by [appsec-analyzer](https://github.com/appsec-foundry/appsec-analyzer#quick-start).**
+> Please use `appsec-analyzer` for new installations and new work.
 
 [![Version](https://img.shields.io/badge/version-0.6.0--beta.6.dev0-orange.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
