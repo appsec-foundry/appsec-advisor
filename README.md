@@ -1,15 +1,15 @@
 # appsec-advisor
 
+> [!CAUTION]
+> ## `appsec-advisor` is superseded
+> **Use [appsec-analyzer](https://github.com/appsec-foundry/appsec-analyzer#quick-start) instead.** Do not start new installations or new work with `appsec-advisor`.
+
 [![Version](https://img.shields.io/badge/version-0.6.0--beta.6.dev0-orange.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-5A67D8.svg)](https://docs.claude.com/en/docs/claude-code)
 [![Security assessment](https://img.shields.io/badge/security%20assessment-repository--based-5A67D8)](docs/security-assessment.md)
 [![SARIF](https://img.shields.io/badge/SARIF-v2.1.0-blue.svg)](https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html)
 [![codecov](https://codecov.io/gh/appsec-foundry/appsec-advisor/graph/badge.svg)](https://codecov.io/gh/appsec-foundry/appsec-advisor)
-
-> ⚠️ **Superseded: use [appsec-analyzer](https://github.com/appsec-foundry/appsec-analyzer) instead.** `appsec-advisor` is no longer the recommended tool for security assessments. New installations and new work should use `appsec-analyzer`.
-
-> ⚠️ **Beta.** `appsec-advisor` is under active development. Commands, schemas, and output may change without notice.
 
 `appsec-advisor` is a Claude Code plugin that bundles application security tools for a repository. The tools read code and configuration, and each finding points to the code it is based on.
 
