@@ -3,6 +3,7 @@
 > [!IMPORTANT]
 > **`appsec-advisor` is superseded by [appsec-analyzer](https://github.com/appsec-foundry/appsec-analyzer#quick-start).**
 > Please use `appsec-analyzer` for new installations and new work.
+> `appsec-analyzer` may later be integrated into `appsec-advisor`.
 
 [![Version](https://img.shields.io/badge/version-0.6.0--beta.5-orange.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
